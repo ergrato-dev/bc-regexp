@@ -4,6 +4,12 @@
 > - **JavaScript:** `/patron/gi` — flags inline. Métodos: `.match()`, `.matchAll()`, `.replace()`
 > - **Python:** `re.compile(r'patron', re.IGNORECASE | re.MULTILINE)` — flags como constantes. Métodos: `.findall()`, `.finditer()`, `.sub()`
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un **buscador de texto avanzado** que utilice todos los flags disponibles para ofrecer búsquedas flexibles y potentes.

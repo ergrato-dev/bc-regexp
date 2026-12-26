@@ -4,6 +4,12 @@
 > - **JavaScript:** `/patron/flags` con `.test()`, `.match()`, `.replace()`
 > - **Python:** `re.compile(r'patron')` con `.search()`, `.findall()`, `.sub()`
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Crear un **sistema de validación de formularios** usando lookarounds para:
